@@ -1,0 +1,1668 @@
+
+============================================================
+Training Run @ 2025-12-31 15:55:49
+Training samples: 12
+Kernel: 1**2 * RBF(length_scale=[1.41, 0.263, 2, 0.332, 0.147, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.794134
+  Median std: 0.795893
+  Min    std: 0.471608
+  Max    std: 1.017752
+
+============================================================
+Training Run @ 2025-12-31 15:59:32
+Training samples: 12
+Kernel: 1.09**2 * RBF(length_scale=[0.379, 2, 2, 1.12, 0.355, 0.516]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.412163
+  Median std: 0.410163
+  Min    std: 0.162513
+  Max    std: 0.633147
+
+============================================================
+Training Run @ 2025-12-31 16:20:07
+Training samples: 12
+Kernel: 0.945**2 * RBF(length_scale=[0.01, 0.311, 2, 2, 2, 0.243]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 1.020965
+  Median std: 1.020965
+  Min    std: 1.020964
+  Max    std: 1.020965
+
+============================================================
+Training Run @ 2025-12-31 19:46:37
+Training samples: 12
+Kernel: 1**2 * RBF(length_scale=[2, 0.0888, 2, 2, 2, 0.416]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 9/64 cells = 14%
+Grid Predictive Std Summary:
+  Mean   std: 0.505198
+  Median std: 0.534076
+  Min    std: 0.124246
+  Max    std: 0.721647
+
+============================================================
+Training Run @ 2025-12-31 19:57:41
+Training samples: 12
+Kernel: 0.978**2 * RBF(length_scale=[0.119, 2, 0.111, 2, 2, 0.2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.699433
+  Median std: 0.776022
+  Min    std: 0.312254
+  Max    std: 0.827800
+
+============================================================
+Training Run @ 2025-12-31 20:15:04
+Training samples: 12
+Kernel: 1.04**2 * RBF(length_scale=[2, 0.655, 2, 0.53, 0.244, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.357670
+  Median std: 0.352150
+  Min    std: 0.203689
+  Max    std: 0.496223
+
+============================================================
+Training Run @ 2025-12-31 20:31:16
+Training samples: 12
+Kernel: 1.01**2 * RBF(length_scale=[2, 2, 2, 2, 0.302, 0.144]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.596851
+  Median std: 0.589099
+  Min    std: 0.226878
+  Max    std: 0.947880
+
+============================================================
+Training Run @ 2025-12-31 22:08:18
+Training samples: 12
+Kernel: 0.15**2 * RBF(length_scale=[2, 2, 2, 2, 2, 0.259]) + WhiteKernel(noise_level=0.978)
+R² (training): 0.042836
+Coverage: 9/64 cells = 14%
+Grid Predictive Std Summary:
+  Mean   std: 1.079318
+  Median std: 1.079318
+  Min    std: 1.079256
+  Max    std: 1.079380
+
+============================================================
+Training Run @ 2025-12-31 22:09:23
+Training samples: 12
+Kernel: 1.02**2 * RBF(length_scale=[2, 1.95, 2, 0.0692, 2, 0.749]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.604253
+  Median std: 0.645220
+  Min    std: 0.257922
+  Max    std: 0.754625
+
+============================================================
+Training Run @ 2025-12-31 22:26:50
+Training samples: 12
+Kernel: 0.995**2 * RBF(length_scale=[1.75, 2, 2, 0.0413, 1.13, 2]) + WhiteKernel(noise_level=3.44e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.502687
+  Median std: 0.508025
+  Min    std: 0.241376
+  Max    std: 0.699735
+
+============================================================
+Training Run @ 2025-12-31 22:27:29
+Training samples: 12
+Kernel: 1.14**2 * RBF(length_scale=[2, 1.05, 0.415, 2, 0.289, 0.583]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.445761
+  Median std: 0.457968
+  Min    std: 0.168190
+  Max    std: 0.681364
+
+============================================================
+Training Run @ 2026-01-01 11:49:30
+Training samples: 12
+Kernel: 0.956**2 * RBF(length_scale=[2, 2, 0.396, 0.287, 0.802, 0.451]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.444169
+  Median std: 0.439537
+  Min    std: 0.215410
+  Max    std: 0.679641
+
+============================================================
+Training Run @ 2026-01-01 12:34:21
+Training samples: 12
+Kernel: 0.988**2 * RBF(length_scale=[2, 0.176, 2, 2, 2, 0.27]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.364435
+  Median std: 0.368325
+  Min    std: 0.231990
+  Max    std: 0.451093
+
+============================================================
+Training Run @ 2026-01-01 12:38:22
+Training samples: 12
+Kernel: 0.979**2 * RBF(length_scale=[2, 2, 2, 0.111, 0.0946, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.742365
+  Median std: 0.782855
+  Min    std: 0.535819
+  Max    std: 0.824588
+
+============================================================
+Training Run @ 2026-01-01 13:10:27
+Training samples: 12
+Kernel: 1.01**2 * RBF(length_scale=[2, 2, 0.331, 0.263, 2, 0.354]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.513478
+  Median std: 0.509040
+  Min    std: 0.326403
+  Max    std: 0.758846
+
+============================================================
+Training Run @ 2026-01-01 13:11:44
+Training samples: 12
+Kernel: 0.985**2 * RBF(length_scale=[2, 0.0602, 2, 0.297, 2, 0.695]) + WhiteKernel(noise_level=1.12e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.640522
+  Median std: 0.666776
+  Min    std: 0.271346
+  Max    std: 0.816358
+
+============================================================
+Training Run @ 2026-01-01 13:48:41
+Training samples: 12
+Kernel: 1.08**2 * RBF(length_scale=[2, 0.393, 1.06, 2, 2, 0.277]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.327454
+  Median std: 0.323228
+  Min    std: 0.150313
+  Max    std: 0.532515
+
+============================================================
+Training Run @ 2026-01-01 13:52:19
+Training samples: 12
+Kernel: 0.99**2 * RBF(length_scale=[2, 0.44, 2, 0.309, 2, 0.249]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.603363
+  Median std: 0.637181
+  Min    std: 0.291400
+  Max    std: 0.884990
+
+============================================================
+Training Run @ 2026-01-01 13:54:56
+Training samples: 12
+Kernel: 1**2 * RBF(length_scale=[2, 2, 2, 2, 2, 0.0184]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.658983
+  Median std: 0.684599
+  Min    std: 0.425657
+  Max    std: 0.831187
+
+============================================================
+Training Run @ 2026-01-01 14:17:59
+Training samples: 12
+Kernel: 1.02**2 * RBF(length_scale=[1.71, 2, 2, 0.113, 2, 0.46]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.511041
+  Median std: 0.469621
+  Min    std: 0.264723
+  Max    std: 0.821539
+
+============================================================
+Training Run @ 2026-01-01 14:20:13
+Training samples: 12
+Kernel: 1.27**2 * RBF(length_scale=[0.471, 0.489, 2, 2, 2, 0.458]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.393062
+  Median std: 0.384200
+  Min    std: 0.150444
+  Max    std: 0.611737
+
+============================================================
+Training Run @ 2026-01-01 14:24:49
+Training samples: 12
+Kernel: 1.03**2 * RBF(length_scale=[2, 2, 2, 0.093, 2, 0.427]) + WhiteKernel(noise_level=1.17e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.733317
+  Median std: 0.751633
+  Min    std: 0.402754
+  Max    std: 1.013634
+
+============================================================
+Training Run @ 2026-01-01 14:27:53
+Training samples: 12
+Kernel: 0.994**2 * RBF(length_scale=[0.179, 2, 2, 0.618, 1.4, 2]) + WhiteKernel(noise_level=0.132)
+R² (training): 0.959653
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.691678
+  Median std: 0.664322
+  Min    std: 0.518796
+  Max    std: 0.859488
+
+============================================================
+Training Run @ 2026-01-01 14:48:05
+Training samples: 12
+Kernel: 0.868**2 * RBF(length_scale=[0.0909, 2, 0.574, 2, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.405770
+  Median std: 0.385833
+  Min    std: 0.246679
+  Max    std: 0.569102
+
+============================================================
+Training Run @ 2026-01-01 15:03:30
+Training samples: 12
+Kernel: 0.958**2 * RBF(length_scale=[0.222, 0.0451, 2, 2, 2, 2]) + WhiteKernel(noise_level=1.76e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.828611
+  Median std: 0.959629
+  Min    std: 0.209539
+  Max    std: 1.034356
+
+============================================================
+Training Run @ 2026-01-01 15:58:21
+Training samples: 12
+Kernel: 0.57**2 * RBF(length_scale=[2, 2, 2, 2, 2, 0.0962]) + WhiteKernel(noise_level=0.679)
+R² (training): 0.500762
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 1.008979
+  Median std: 1.008957
+  Min    std: 0.993047
+  Max    std: 1.023791
+
+============================================================
+Training Run @ 2026-01-01 16:42:43
+Training samples: 12
+Kernel: 0.971**2 * RBF(length_scale=[2, 2, 2, 0.0584, 2, 0.133]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.762260
+  Median std: 0.809570
+  Min    std: 0.345346
+  Max    std: 1.035055
+
+============================================================
+Training Run @ 2026-01-01 22:53:59
+Training samples: 12
+Kernel: 1.02**2 * RBF(length_scale=[2, 0.976, 0.082, 2, 2, 1.23]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.479530
+  Median std: 0.502330
+  Min    std: 0.216291
+  Max    std: 0.706792
+
+============================================================
+Training Run @ 2026-01-01 22:54:12
+Training samples: 19
+Kernel: 1.01**2 * RBF(length_scale=[0.361, 0.33, 0.285, 0.083, 0.298, 2]) + WhiteKernel(noise_level=3.27e-06)
+R² (training): 1.000000
+Coverage: 14/64 cells = 22%
+Grid Predictive Std Summary:
+  Mean   std: 0.989153
+  Median std: 1.103460
+  Min    std: 0.003012
+  Max    std: 1.172511
+
+============================================================
+Training Run @ 2026-01-02 10:44:23
+Training samples: 12
+Kernel: 1.06**2 * RBF(length_scale=[2, 1.39, 2, 2, 2, 0.105]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.397217
+  Median std: 0.406397
+  Min    std: 0.161091
+  Max    std: 0.519393
+
+============================================================
+Training Run @ 2026-01-02 10:44:39
+Training samples: 19
+Kernel: 0.946**2 * RBF(length_scale=[2, 2, 0.079, 0.119, 2, 0.217]) + WhiteKernel(noise_level=0.166)
+R² (training): 0.962935
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.807385
+  Median std: 0.798429
+  Min    std: 0.557685
+  Max    std: 1.032653
+
+============================================================
+Training Run @ 2026-01-02 11:50:59
+Training samples: 12
+Kernel: 1.1**2 * RBF(length_scale=[2, 2, 2, 1.76, 1.01, 0.126]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.322822
+  Median std: 0.319675
+  Min    std: 0.134760
+  Max    std: 0.469328
+
+============================================================
+Training Run @ 2026-01-02 11:51:11
+Training samples: 19
+Kernel: 0.935**2 * RBF(length_scale=[0.0248, 0.481, 0.027, 0.57, 2, 0.0104]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 15/64 cells = 23%
+Grid Predictive Std Summary:
+  Mean   std: 0.752779
+  Median std: 0.958187
+  Min    std: 0.001449
+  Max    std: 0.958187
+
+============================================================
+Training Run @ 2026-01-02 11:54:37
+Training samples: 12
+Kernel: 0.978**2 * RBF(length_scale=[2, 2, 0.545, 0.273, 0.227, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.500566
+  Median std: 0.527231
+  Min    std: 0.246761
+  Max    std: 0.701922
+
+============================================================
+Training Run @ 2026-01-02 11:54:48
+Training samples: 19
+Kernel: 0.98**2 * RBF(length_scale=[0.208, 0.215, 2, 0.252, 0.202, 0.381]) + WhiteKernel(noise_level=1.05e-06)
+R² (training): 1.000000
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.697957
+  Median std: 0.870350
+  Min    std: 0.001362
+  Max    std: 0.918278
+
+============================================================
+Training Run @ 2026-01-02 11:57:41
+Training samples: 12
+Kernel: 0.908**2 * RBF(length_scale=[2, 2, 2, 2, 2, 0.02]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.458271
+  Median std: 0.459668
+  Min    std: 0.286024
+  Max    std: 0.604881
+
+============================================================
+Training Run @ 2026-01-02 11:58:00
+Training samples: 19
+Kernel: 0.804**2 * RBF(length_scale=[2, 2, 2, 2, 0.462, 0.0217]) + WhiteKernel(noise_level=0.42)
+R² (training): 0.776149
+Coverage: 15/64 cells = 23%
+Grid Predictive Std Summary:
+  Mean   std: 0.679565
+  Median std: 0.684448
+  Min    std: 0.578265
+  Max    std: 0.759908
+
+============================================================
+Training Run @ 2026-01-02 12:05:11
+Training samples: 12
+Kernel: 0.995**2 * RBF(length_scale=[2, 2, 0.11, 0.272, 2, 0.0608]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.749122
+  Median std: 0.833506
+  Min    std: 0.268438
+  Max    std: 0.845381
+
+============================================================
+Training Run @ 2026-01-02 12:05:24
+Training samples: 19
+Kernel: 0.99**2 * RBF(length_scale=[0.402, 0.01, 2, 2, 0.769, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.359299
+  Median std: 0.316439
+  Min    std: 0.001449
+  Max    std: 0.708858
+
+============================================================
+Training Run @ 2026-01-02 12:10:14
+Training samples: 12
+Kernel: 0.979**2 * RBF(length_scale=[2, 0.474, 2, 0.506, 2, 0.0361]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.943813
+  Median std: 0.994545
+  Min    std: 0.658169
+  Max    std: 1.053245
+
+============================================================
+Training Run @ 2026-01-02 12:10:28
+Training samples: 19
+Kernel: 0.87**2 * RBF(length_scale=[0.675, 2, 2, 0.346, 0.456, 0.034]) + WhiteKernel(noise_level=0.234)
+R² (training): 0.925066
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 1.000900
+  Median std: 1.048000
+  Min    std: 0.699209
+  Max    std: 1.218769
+
+============================================================
+Training Run @ 2026-01-02 12:14:55
+Training samples: 12
+Kernel: 0.978**2 * RBF(length_scale=[2, 2, 2, 2, 2, 0.0677]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.391089
+  Median std: 0.398012
+  Min    std: 0.301148
+  Max    std: 0.449840
+
+============================================================
+Training Run @ 2026-01-02 12:15:26
+Training samples: 19
+Kernel: 1.03**2 * RBF(length_scale=[0.0761, 2, 2, 2, 2, 0.138]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 0.442832
+  Median std: 0.337016
+  Min    std: 0.001149
+  Max    std: 0.918111
+
+============================================================
+Training Run @ 2026-01-02 12:26:24
+Training samples: 12
+Kernel: 0.994**2 * RBF(length_scale=[2, 2, 0.0829, 2, 2, 0.116]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.965722
+  Median std: 0.977044
+  Min    std: 0.788539
+  Max    std: 1.073803
+
+============================================================
+Training Run @ 2026-01-02 12:26:37
+Training samples: 19
+Kernel: 0.98**2 * RBF(length_scale=[1.41, 0.463, 0.114, 0.131, 0.055, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 14/64 cells = 22%
+Grid Predictive Std Summary:
+  Mean   std: 0.980615
+  Median std: 1.201880
+  Min    std: 0.001739
+  Max    std: 1.204565
+
+============================================================
+Training Run @ 2026-01-02 12:31:19
+Training samples: 12
+Kernel: 1.06**2 * RBF(length_scale=[2, 0.651, 0.809, 2, 2, 0.306]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.278947
+  Median std: 0.286254
+  Min    std: 0.133057
+  Max    std: 0.441956
+
+============================================================
+Training Run @ 2026-01-02 12:31:39
+Training samples: 19
+Kernel: 0.841**2 * RBF(length_scale=[0.815, 0.607, 2, 2, 2, 0.23]) + WhiteKernel(noise_level=0.465)
+R² (training): 0.693433
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.600782
+  Median std: 0.611526
+  Min    std: 0.542657
+  Max    std: 0.637468
+
+============================================================
+Training Run @ 2026-01-02 12:32:46
+Training samples: 12
+Kernel: 1.01**2 * RBF(length_scale=[2, 0.471, 2, 0.281, 2, 0.0745]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.713599
+  Median std: 0.743267
+  Min    std: 0.516835
+  Max    std: 0.841508
+
+============================================================
+Training Run @ 2026-01-02 12:33:04
+Training samples: 19
+Kernel: 0.771**2 * RBF(length_scale=[0.306, 0.0144, 0.124, 2, 0.28, 2]) + WhiteKernel(noise_level=0.37)
+R² (training): 0.837498
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 0.972194
+  Median std: 1.004971
+  Min    std: 0.765682
+  Max    std: 1.005706
+
+============================================================
+Training Run @ 2026-01-02 12:40:05
+Training samples: 12
+Kernel: 1.02**2 * RBF(length_scale=[2, 2, 2, 0.198, 0.722, 0.138]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 9/64 cells = 14%
+Grid Predictive Std Summary:
+  Mean   std: 0.625828
+  Median std: 0.661297
+  Min    std: 0.310802
+  Max    std: 0.716100
+
+============================================================
+Training Run @ 2026-01-02 12:40:25
+Training samples: 19
+Kernel: 0.952**2 * RBF(length_scale=[2, 2, 2, 0.132, 0.621, 0.0572]) + WhiteKernel(noise_level=3.15e-06)
+R² (training): 1.000000
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 0.516320
+  Median std: 0.586608
+  Min    std: 0.002483
+  Max    std: 0.897623
+
+============================================================
+Training Run @ 2026-01-02 12:40:40
+Training samples: 25
+Kernel: 0.508**2 * RBF(length_scale=[2, 0.233, 0.16, 2, 0.172, 0.105]) + WhiteKernel(noise_level=0.737)
+R² (training): 0.425258
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 1.099847
+  Median std: 1.117676
+  Min    std: 1.023275
+  Max    std: 1.119905
+
+============================================================
+Training Run @ 2026-01-02 12:42:28
+Training samples: 12
+Kernel: 0.975**2 * RBF(length_scale=[0.361, 2, 2, 0.0648, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.638389
+  Median std: 0.641472
+  Min    std: 0.507915
+  Max    std: 0.735350
+
+============================================================
+Training Run @ 2026-01-02 12:42:41
+Training samples: 19
+Kernel: 1.02**2 * RBF(length_scale=[2, 0.0613, 2, 0.537, 0.0752, 0.162]) + WhiteKernel(noise_level=0.0228)
+R² (training): 0.998416
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.535335
+  Median std: 0.662207
+  Min    std: 0.138642
+  Max    std: 0.761324
+
+============================================================
+Training Run @ 2026-01-02 12:43:00
+Training samples: 25
+Kernel: 0.828**2 * RBF(length_scale=[0.175, 0.0154, 2, 0.0151, 0.0262, 0.0562]) + WhiteKernel(noise_level=0.307)
+R² (training): 0.876372
+Coverage: 20/64 cells = 31%
+Grid Predictive Std Summary:
+  Mean   std: 0.738863
+  Median std: 0.795011
+  Min    std: 0.525478
+  Max    std: 0.795037
+
+============================================================
+Training Run @ 2026-01-02 12:48:39
+Training samples: 12
+Kernel: 1.03**2 * RBF(length_scale=[2, 2, 0.696, 0.0443, 1.27, 2]) + WhiteKernel(noise_level=3.33e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.531249
+  Median std: 0.587414
+  Min    std: 0.129696
+  Max    std: 0.725087
+
+============================================================
+Training Run @ 2026-01-02 12:48:56
+Training samples: 19
+Kernel: 0.664**2 * RBF(length_scale=[2, 2, 2, 0.246, 0.312, 2]) + WhiteKernel(noise_level=0.552)
+R² (training): 0.589303
+Coverage: 15/64 cells = 23%
+Grid Predictive Std Summary:
+  Mean   std: 0.864162
+  Median std: 0.866518
+  Min    std: 0.812414
+  Max    std: 0.901927
+
+============================================================
+Training Run @ 2026-01-02 12:49:11
+Training samples: 25
+Kernel: 0.912**2 * RBF(length_scale=[0.01, 2, 0.19, 0.127, 2, 2]) + WhiteKernel(noise_level=0.247)
+R² (training): 0.891335
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 0.807055
+  Median std: 0.821866
+  Min    std: 0.567299
+  Max    std: 0.989106
+
+============================================================
+Training Run @ 2026-01-02 12:53:34
+Training samples: 12
+Kernel: 1.17**2 * RBF(length_scale=[0.355, 2, 2, 2, 0.802, 0.419]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.485478
+  Median std: 0.512099
+  Min    std: 0.195038
+  Max    std: 0.652865
+
+============================================================
+Training Run @ 2026-01-02 12:53:45
+Training samples: 19
+Kernel: 1.06**2 * RBF(length_scale=[0.373, 0.314, 0.481, 0.789, 0.381, 0.502]) + WhiteKernel(noise_level=0.0542)
+R² (training): 0.992456
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 0.797555
+  Median std: 0.852919
+  Min    std: 0.312058
+  Max    std: 1.010717
+
+============================================================
+Training Run @ 2026-01-02 12:53:57
+Training samples: 25
+Kernel: 0.608**2 * RBF(length_scale=[1.07, 0.217, 2, 2, 2, 0.225]) + WhiteKernel(noise_level=0.666)
+R² (training): 0.469879
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.912754
+  Median std: 0.913521
+  Min    std: 0.868363
+  Max    std: 0.951771
+
+============================================================
+Training Run @ 2026-01-02 12:57:47
+Training samples: 12
+Kernel: 0.981**2 * RBF(length_scale=[2, 2, 2, 0.0992, 2, 0.137]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.797883
+  Median std: 0.862768
+  Min    std: 0.385346
+  Max    std: 1.031169
+
+============================================================
+Training Run @ 2026-01-02 12:57:58
+Training samples: 19
+Kernel: 1.1**2 * RBF(length_scale=[0.987, 2, 0.591, 2, 2, 0.0338]) + WhiteKernel(noise_level=0.0515)
+R² (training): 0.992418
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 0.571612
+  Median std: 0.508249
+  Min    std: 0.249156
+  Max    std: 0.927323
+
+============================================================
+Training Run @ 2026-01-02 12:58:09
+Training samples: 25
+Kernel: 0.731**2 * RBF(length_scale=[2, 2, 0.0352, 0.192, 2, 0.534]) + WhiteKernel(noise_level=0.479)
+R² (training): 0.697981
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.821131
+  Median std: 0.823522
+  Min    std: 0.682510
+  Max    std: 0.926678
+
+============================================================
+Training Run @ 2026-01-02 13:01:30
+Training samples: 12
+Kernel: 0.969**2 * RBF(length_scale=[2, 0.544, 0.442, 2, 0.116, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.717824
+  Median std: 0.787463
+  Min    std: 0.263908
+  Max    std: 0.887914
+
+============================================================
+Training Run @ 2026-01-02 13:01:42
+Training samples: 19
+Kernel: 0.494**2 * RBF(length_scale=[2, 2, 2, 2, 0.196, 0.0443]) + WhiteKernel(noise_level=0.741)
+R² (training): 0.411566
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 1.123587
+  Median std: 1.126737
+  Min    std: 1.080564
+  Max    std: 1.160427
+
+============================================================
+Training Run @ 2026-01-02 13:01:52
+Training samples: 25
+Kernel: 0.297**2 * RBF(length_scale=[2, 2, 2, 2, 0.201, 0.0517]) + WhiteKernel(noise_level=0.904)
+R² (training): 0.158487
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 1.065976
+  Median std: 1.067814
+  Min    std: 1.053458
+  Max    std: 1.074499
+
+============================================================
+Training Run @ 2026-01-02 13:02:36
+Training samples: 12
+Kernel: 0.977**2 * RBF(length_scale=[2, 2, 2, 0.193, 0.343, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.442948
+  Median std: 0.457680
+  Min    std: 0.195171
+  Max    std: 0.615820
+
+============================================================
+Training Run @ 2026-01-02 13:02:46
+Training samples: 19
+Kernel: 1**2 * RBF(length_scale=[2, 0.88, 0.44, 0.213, 0.393, 2]) + WhiteKernel(noise_level=0.0475)
+R² (training): 0.992493
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.501957
+  Median std: 0.504413
+  Min    std: 0.254065
+  Max    std: 0.744265
+
+============================================================
+Training Run @ 2026-01-02 13:03:10
+Training samples: 25
+Kernel: 0.949**2 * RBF(length_scale=[2, 0.75, 0.757, 0.156, 0.249, 2]) + WhiteKernel(noise_level=0.219)
+R² (training): 0.891896
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.622613
+  Median std: 0.623838
+  Min    std: 0.457192
+  Max    std: 0.786274
+
+============================================================
+Training Run @ 2026-01-02 13:04:21
+Training samples: 12
+Kernel: 1**2 * RBF(length_scale=[2, 2, 2, 0.324, 2, 0.054]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.703210
+  Median std: 0.698706
+  Min    std: 0.307475
+  Max    std: 1.012695
+
+============================================================
+Training Run @ 2026-01-02 13:04:32
+Training samples: 19
+Kernel: 0.994**2 * RBF(length_scale=[2, 0.436, 0.0757, 0.25, 0.172, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 15/64 cells = 23%
+Grid Predictive Std Summary:
+  Mean   std: 0.817713
+  Median std: 0.982999
+  Min    std: 0.001533
+  Max    std: 1.076894
+
+============================================================
+Training Run @ 2026-01-02 13:04:44
+Training samples: 25
+Kernel: 0.942**2 * RBF(length_scale=[0.95, 0.93, 0.038, 0.735, 0.19, 2]) + WhiteKernel(noise_level=0.136)
+R² (training): 0.955351
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.841633
+  Median std: 0.914158
+  Min    std: 0.439147
+  Max    std: 1.072984
+
+============================================================
+Training Run @ 2026-01-02 13:07:08
+Training samples: 12
+Kernel: 0.996**2 * RBF(length_scale=[2, 0.0765, 2, 2, 0.97, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.480072
+  Median std: 0.476653
+  Min    std: 0.278709
+  Max    std: 0.669200
+
+============================================================
+Training Run @ 2026-01-02 13:07:18
+Training samples: 19
+Kernel: 1.07**2 * RBF(length_scale=[0.338, 0.123, 1.15, 0.701, 0.418, 0.993]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.540851
+  Median std: 0.555753
+  Min    std: 0.001295
+  Max    std: 0.865503
+
+============================================================
+Training Run @ 2026-01-02 13:07:29
+Training samples: 25
+Kernel: 0.819**2 * RBF(length_scale=[0.229, 2, 2, 0.0381, 2, 2]) + WhiteKernel(noise_level=0.329)
+R² (training): 0.821623
+Coverage: 21/64 cells = 33%
+Grid Predictive Std Summary:
+  Mean   std: 0.612573
+  Median std: 0.605649
+  Min    std: 0.565794
+  Max    std: 0.680998
+
+============================================================
+Training Run @ 2026-01-02 13:13:45
+Training samples: 12
+Kernel: 0.977**2 * RBF(length_scale=[2, 2, 0.0565, 0.738, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.415638
+  Median std: 0.393588
+  Min    std: 0.207022
+  Max    std: 0.610230
+
+============================================================
+Training Run @ 2026-01-02 13:13:55
+Training samples: 19
+Kernel: 0.531**2 * RBF(length_scale=[2, 2, 0.01, 0.01, 2, 2]) + WhiteKernel(noise_level=0.672)
+R² (training): 0.491638
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.975289
+  Median std: 1.000569
+  Min    std: 0.890476
+  Max    std: 1.000569
+
+============================================================
+Training Run @ 2026-01-02 13:14:09
+Training samples: 25
+Kernel: 0.858**2 * RBF(length_scale=[0.5, 2, 0.021, 2, 0.0522, 0.0624]) + WhiteKernel(noise_level=0.282)
+R² (training): 0.875147
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.917644
+  Median std: 1.011014
+  Min    std: 0.604602
+  Max    std: 1.057994
+
+============================================================
+Training Run @ 2026-01-02 13:17:31
+Training samples: 12
+Kernel: 1.01**2 * RBF(length_scale=[2, 2, 2, 2, 2, 0.0679]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.489436
+  Median std: 0.508262
+  Min    std: 0.207253
+  Max    std: 0.689455
+
+============================================================
+Training Run @ 2026-01-02 13:17:42
+Training samples: 19
+Kernel: 0.605**2 * RBF(length_scale=[2, 0.398, 2, 2, 2, 0.0689]) + WhiteKernel(noise_level=0.592)
+R² (training): 0.580735
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.914042
+  Median std: 0.925042
+  Min    std: 0.841062
+  Max    std: 0.952739
+
+============================================================
+Training Run @ 2026-01-02 13:17:51
+Training samples: 25
+Kernel: 0.613**2 * RBF(length_scale=[2, 0.493, 2, 2, 1.08, 0.199]) + WhiteKernel(noise_level=0.651)
+R² (training): 0.472056
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.828478
+  Median std: 0.829349
+  Min    std: 0.791969
+  Max    std: 0.855505
+
+============================================================
+Training Run @ 2026-01-02 13:19:49
+Training samples: 12
+Kernel: 0.935**2 * RBF(length_scale=[2, 0.157, 2, 2, 0.199, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.446549
+  Median std: 0.401153
+  Min    std: 0.325140
+  Max    std: 0.651671
+
+============================================================
+Training Run @ 2026-01-02 13:20:00
+Training samples: 19
+Kernel: 1.01**2 * RBF(length_scale=[0.14, 0.081, 0.603, 2, 2, 0.554]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.444025
+  Median std: 0.497356
+  Min    std: 0.001043
+  Max    std: 0.739502
+
+============================================================
+Training Run @ 2026-01-02 13:20:10
+Training samples: 25
+Kernel: 0.841**2 * RBF(length_scale=[1.51, 0.195, 2, 1.46, 0.23, 2]) + WhiteKernel(noise_level=0.306)
+R² (training): 0.802574
+Coverage: 20/64 cells = 31%
+Grid Predictive Std Summary:
+  Mean   std: 0.461573
+  Median std: 0.453604
+  Min    std: 0.426929
+  Max    std: 0.498536
+
+============================================================
+Training Run @ 2026-01-02 13:21:58
+Training samples: 12
+Kernel: 1.02**2 * RBF(length_scale=[2, 0.36, 0.355, 2, 1.14, 2]) + WhiteKernel(noise_level=0.0428)
+R² (training): 0.993264
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.389502
+  Median std: 0.404302
+  Min    std: 0.266090
+  Max    std: 0.495977
+
+============================================================
+Training Run @ 2026-01-02 13:22:08
+Training samples: 19
+Kernel: 0.955**2 * RBF(length_scale=[0.437, 0.343, 0.191, 2, 2, 2]) + WhiteKernel(noise_level=0.0108)
+R² (training): 0.999416
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.333519
+  Median std: 0.343218
+  Min    std: 0.104931
+  Max    std: 0.494305
+
+============================================================
+Training Run @ 2026-01-02 13:22:19
+Training samples: 25
+Kernel: 0.859**2 * RBF(length_scale=[2, 0.202, 0.0442, 2, 2, 2]) + WhiteKernel(noise_level=0.23)
+R² (training): 0.891165
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.491054
+  Median std: 0.439135
+  Min    std: 0.383105
+  Max    std: 0.665139
+
+============================================================
+Training Run @ 2026-01-02 13:23:19
+Training samples: 12
+Kernel: 0.992**2 * RBF(length_scale=[2, 0.0469, 2, 0.363, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.655335
+  Median std: 0.697614
+  Min    std: 0.372875
+  Max    std: 0.784933
+
+============================================================
+Training Run @ 2026-01-02 13:23:29
+Training samples: 19
+Kernel: 1.01**2 * RBF(length_scale=[0.0199, 0.0229, 2, 0.0131, 0.346, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 0.549102
+  Median std: 0.742787
+  Min    std: 0.001043
+  Max    std: 0.742787
+
+============================================================
+Training Run @ 2026-01-02 13:23:38
+Training samples: 25
+Kernel: 0.778**2 * RBF(length_scale=[0.01, 0.19, 0.229, 0.147, 0.409, 2]) + WhiteKernel(noise_level=0.316)
+R² (training): 0.849488
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.614842
+  Median std: 0.659459
+  Min    std: 0.460381
+  Max    std: 0.662956
+
+============================================================
+Training Run @ 2026-01-06 12:54:16
+Training samples: 12
+Kernel: 0.979**2 * RBF(length_scale=[0.31, 0.211, 2, 2, 2, 0.665]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.443379
+  Median std: 0.437372
+  Min    std: 0.157772
+  Max    std: 0.657162
+
+============================================================
+Training Run @ 2026-01-06 13:15:59
+Training samples: 19
+Kernel: 1.05**2 * RBF(length_scale=[0.308, 0.165, 0.164, 2, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.443452
+  Median std: 0.538663
+  Min    std: 0.001043
+  Max    std: 0.746435
+
+============================================================
+Training Run @ 2026-01-06 13:16:09
+Training samples: 25
+Kernel: 0.585**2 * RBF(length_scale=[2, 2, 2, 0.174, 0.0258, 2]) + WhiteKernel(noise_level=0.623)
+R² (training): 0.543323
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.821375
+  Median std: 0.814771
+  Min    std: 0.785769
+  Max    std: 0.859168
+
+============================================================
+Training Run @ 2026-01-06 13:18:30
+Training samples: 12
+Kernel: 1.17**2 * RBF(length_scale=[2, 0.528, 0.624, 0.411, 2, 2]) + WhiteKernel(noise_level=0.0172)
+R² (training): 0.998691
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.443666
+  Median std: 0.451215
+  Min    std: 0.206344
+  Max    std: 0.642713
+
+============================================================
+Training Run @ 2026-01-06 13:18:44
+Training samples: 19
+Kernel: 1.02**2 * RBF(length_scale=[0.718, 0.0294, 2, 2, 0.748, 0.441]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.774839
+  Median std: 0.910565
+  Min    std: 0.001506
+  Max    std: 1.241307
+
+============================================================
+Training Run @ 2026-01-06 13:18:55
+Training samples: 25
+Kernel: 0.901**2 * RBF(length_scale=[2, 0.0864, 2, 0.578, 2, 2]) + WhiteKernel(noise_level=0.355)
+R² (training): 0.773275
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.986327
+  Median std: 0.951420
+  Min    std: 0.800185
+  Max    std: 1.247967
+
+============================================================
+Training Run @ 2026-01-07 11:03:10
+Training samples: 12
+Kernel: 0.969**2 * RBF(length_scale=[0.484, 2, 2, 0.106, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.416270
+  Median std: 0.392263
+  Min    std: 0.276974
+  Max    std: 0.585711
+
+============================================================
+Training Run @ 2026-01-07 11:54:50
+Training samples: 19
+Kernel: 0.999**2 * RBF(length_scale=[2, 2, 0.0103, 2, 2, 2]) + WhiteKernel(noise_level=0.016)
+R² (training): 0.998219
+Coverage: 15/64 cells = 23%
+Grid Predictive Std Summary:
+  Mean   std: 0.383335
+  Median std: 0.386335
+  Min    std: 0.124499
+  Max    std: 0.593618
+
+============================================================
+Training Run @ 2026-01-07 11:54:59
+Training samples: 25
+Kernel: 0.519**2 * RBF(length_scale=[2, 0.419, 0.122, 2, 2, 0.182]) + WhiteKernel(noise_level=0.672)
+R² (training): 0.473621
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.862891
+  Median std: 0.859264
+  Min    std: 0.825616
+  Max    std: 0.901439
+
+============================================================
+Training Run @ 2026-01-10 14:20:15
+Training samples: 12
+Kernel: 0.966**2 * RBF(length_scale=[2, 0.145, 2, 0.0752, 2, 1.29]) + WhiteKernel(noise_level=1.02e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.597556
+  Median std: 0.616104
+  Min    std: 0.410893
+  Max    std: 0.737126
+
+============================================================
+Training Run @ 2026-01-10 14:22:49
+Training samples: 12
+Kernel: 0.936**2 * RBF(length_scale=[0.0222, 0.825, 2, 2, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.773911
+  Median std: 0.774413
+  Min    std: 0.765377
+  Max    std: 0.781505
+
+============================================================
+Training Run @ 2026-01-10 14:44:03
+Training samples: 12
+Kernel: 1.01**2 * RBF(length_scale=[2, 2, 0.801, 0.032, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.629363
+  Median std: 0.708818
+  Min    std: 0.155757
+  Max    std: 0.809982
+
+============================================================
+Training Run @ 2026-01-10 14:44:35
+Training samples: 19
+Kernel: 0.997**2 * RBF(length_scale=[0.587, 2, 0.342, 2, 0.059, 2]) + WhiteKernel(noise_level=0.00466)
+R² (training): 0.999702
+Coverage: 14/64 cells = 22%
+Grid Predictive Std Summary:
+  Mean   std: 0.524423
+  Median std: 0.617505
+  Min    std: 0.082256
+  Max    std: 0.737981
+
+============================================================
+Training Run @ 2026-01-10 14:45:22
+Training samples: 12
+Kernel: 0.992**2 * RBF(length_scale=[2, 0.33, 2, 0.745, 0.288, 0.135]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.681468
+  Median std: 0.747607
+  Min    std: 0.412543
+  Max    std: 0.821000
+
+============================================================
+Training Run @ 2026-01-10 15:13:33
+Training samples: 12
+Kernel: 0.912**2 * RBF(length_scale=[2, 2, 2, 0.204, 2, 0.0856]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.637217
+  Median std: 0.636568
+  Min    std: 0.483187
+  Max    std: 0.760248
+
+============================================================
+Training Run @ 2026-01-10 17:12:07
+Training samples: 12
+Kernel: 1.01**2 * RBF(length_scale=[2, 0.834, 0.354, 2, 0.219, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.501895
+  Median std: 0.528390
+  Min    std: 0.250621
+  Max    std: 0.690054
+
+============================================================
+Training Run @ 2026-01-10 17:19:02
+Training samples: 12
+Kernel: 1.03**2 * RBF(length_scale=[1.39, 2, 2, 0.268, 2, 0.212]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.440220
+  Median std: 0.417666
+  Min    std: 0.223079
+  Max    std: 0.630603
+
+============================================================
+Training Run @ 2026-01-10 17:19:52
+Training samples: 19
+Kernel: 0.963**2 * RBF(length_scale=[0.0549, 0.757, 2, 0.138, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.494215
+  Median std: 0.578337
+  Min    std: 0.001399
+  Max    std: 0.849342
+
+============================================================
+Training Run @ 2026-01-10 17:21:04
+Training samples: 12
+Kernel: 0.989**2 * RBF(length_scale=[0.73, 0.247, 2, 2, 2, 0.131]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.697090
+  Median std: 0.742142
+  Min    std: 0.204491
+  Max    std: 0.988600
+
+============================================================
+Training Run @ 2026-01-10 17:36:21
+Training samples: 12
+Kernel: 1.07**2 * RBF(length_scale=[0.354, 2, 0.531, 2, 2, 0.206]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.641001
+  Median std: 0.585906
+  Min    std: 0.297587
+  Max    std: 0.958650
+
+============================================================
+Training Run @ 2026-01-10 19:58:02
+Training samples: 12
+Kernel: 1.1**2 * RBF(length_scale=[0.573, 2, 2, 2, 0.16, 1.09]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.531015
+  Median std: 0.539126
+  Min    std: 0.264206
+  Max    std: 0.742566
+
+============================================================
+Training Run @ 2026-01-10 19:58:40
+Training samples: 19
+Kernel: 1.02**2 * RBF(length_scale=[2, 0.134, 2, 0.237, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 15/64 cells = 23%
+Grid Predictive Std Summary:
+  Mean   std: 0.520539
+  Median std: 0.585906
+  Min    std: 0.001739
+  Max    std: 0.781018
+
+============================================================
+Training Run @ 2026-01-10 19:59:07
+Training samples: 25
+Kernel: 0.89**2 * RBF(length_scale=[0.01, 2, 2, 0.01, 2, 2]) + WhiteKernel(noise_level=0.26)
+R² (training): 0.886281
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.946795
+  Median std: 0.873121
+  Min    std: 0.740313
+  Max    std: 1.276111
+
+============================================================
+Training Run @ 2026-01-11 18:44:01
+Training samples: 12
+Kernel: 0.799**2 * RBF(length_scale=[0.45, 2, 2, 2, 2, 0.384]) + WhiteKernel(noise_level=0.51)
+R² (training): 0.667663
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.902754
+  Median std: 0.901872
+  Min    std: 0.879021
+  Max    std: 0.930374
+
+============================================================
+Training Run @ 2026-01-11 18:44:34
+Training samples: 19
+Kernel: 1.2**2 * RBF(length_scale=[2, 0.92, 0.588, 2, 1.41, 0.163]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.439771
+  Median std: 0.417760
+  Min    std: 0.001533
+  Max    std: 0.828184
+
+============================================================
+Training Run @ 2026-01-11 18:44:56
+Training samples: 25
+Kernel: 0.907**2 * RBF(length_scale=[2, 2, 2, 2, 0.362, 0.0356]) + WhiteKernel(noise_level=0.226)
+R² (training): 0.911030
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.747890
+  Median std: 0.673709
+  Min    std: 0.570266
+  Max    std: 1.005920
+
+============================================================
+Training Run @ 2026-01-11 18:45:42
+Training samples: 12
+Kernel: 1.03**2 * RBF(length_scale=[2, 0.368, 0.164, 2, 0.848, 1.37]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.568133
+  Median std: 0.563207
+  Min    std: 0.349303
+  Max    std: 0.765289
+
+============================================================
+Training Run @ 2026-01-11 18:46:15
+Training samples: 19
+Kernel: 0.926**2 * RBF(length_scale=[0.251, 0.196, 1.78, 2, 0.358, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.512620
+  Median std: 0.503439
+  Min    std: 0.001665
+  Max    std: 0.903088
+
+============================================================
+Training Run @ 2026-01-13 13:56:24
+Training samples: 12
+Kernel: 0.973**2 * RBF(length_scale=[2, 0.0559, 0.17, 2, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.754442
+  Median std: 0.819382
+  Min    std: 0.221228
+  Max    std: 1.050462
+
+============================================================
+Training Run @ 2026-01-13 14:22:09
+Training samples: 12
+Kernel: 0.0603**2 * RBF(length_scale=[0.01, 0.01, 0.01, 0.01, 0.01, 0.01]) + WhiteKernel(noise_level=0.996)
+R² (training): 0.007270
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 1.080123
+  Median std: 1.080123
+  Min    std: 1.080123
+  Max    std: 1.080123
+
+============================================================
+Training Run @ 2026-01-13 14:22:57
+Training samples: 19
+Kernel: 0.774**2 * RBF(length_scale=[0.163, 0.0111, 2, 2, 2, 0.831]) + WhiteKernel(noise_level=0.291)
+R² (training): 0.882187
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.940464
+  Median std: 0.909802
+  Min    std: 0.776697
+  Max    std: 1.160475
+
+============================================================
+Training Run @ 2026-01-13 14:25:33
+Training samples: 25
+Kernel: 0.841**2 * RBF(length_scale=[2, 0.134, 0.21, 0.188, 0.197, 2]) + WhiteKernel(noise_level=0.289)
+R² (training): 0.852553
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 1.124494
+  Median std: 1.211398
+  Min    std: 0.719749
+  Max    std: 1.239854
+
+============================================================
+Training Run @ 2026-01-16 09:11:39
+Training samples: 12
+Kernel: 0.966**2 * RBF(length_scale=[2, 0.144, 2, 0.138, 0.971, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.835117
+  Median std: 0.876207
+  Min    std: 0.532874
+  Max    std: 1.022031
+
+============================================================
+Training Run @ 2026-01-16 09:12:25
+Training samples: 19
+Kernel: 1.02**2 * RBF(length_scale=[0.952, 0.206, 2, 0.152, 1.39, 1.7]) + WhiteKernel(noise_level=0.191)
+R² (training): 0.929403
+Coverage: 16/64 cells = 25%
+Grid Predictive Std Summary:
+  Mean   std: 0.718976
+  Median std: 0.764461
+  Min    std: 0.451609
+  Max    std: 0.909493
+
+============================================================
+Training Run @ 2026-01-16 09:12:35
+Training samples: 25
+Kernel: 0.809**2 * RBF(length_scale=[0.622, 0.425, 2, 0.35, 2, 2]) + WhiteKernel(noise_level=0.47)
+R² (training): 0.658030
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.887617
+  Median std: 0.889507
+  Min    std: 0.800641
+  Max    std: 0.971171
+
+============================================================
+Training Run @ 2026-01-16 09:29:23
+Training samples: 12
+Kernel: 0.964**2 * RBF(length_scale=[2, 0.112, 0.156, 2, 2, 2]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 10/64 cells = 16%
+Grid Predictive Std Summary:
+  Mean   std: 0.770263
+  Median std: 0.877297
+  Min    std: 0.217480
+  Max    std: 0.990767
+
+============================================================
+Training Run @ 2026-01-16 09:29:33
+Training samples: 19
+Kernel: 0.973**2 * RBF(length_scale=[0.272, 0.372, 0.177, 2, 2, 1.34]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 15/64 cells = 23%
+Grid Predictive Std Summary:
+  Mean   std: 0.435851
+  Median std: 0.373167
+  Min    std: 0.001295
+  Max    std: 0.723162
+
+============================================================
+Training Run @ 2026-01-16 09:29:42
+Training samples: 25
+Kernel: 0.797**2 * RBF(length_scale=[0.192, 2, 2, 0.187, 2, 0.159]) + WhiteKernel(noise_level=0.31)
+R² (training): 0.837173
+Coverage: 19/64 cells = 30%
+Grid Predictive Std Summary:
+  Mean   std: 0.625134
+  Median std: 0.616119
+  Min    std: 0.548103
+  Max    std: 0.732367
+
+============================================================
+Training Run @ 2026-01-16 09:36:35
+Training samples: 12
+Kernel: 0.981**2 * RBF(length_scale=[0.413, 2, 2, 0.151, 0.545, 0.15]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.892906
+  Median std: 0.957757
+  Min    std: 0.477467
+  Max    std: 1.057560
+
+============================================================
+Training Run @ 2026-01-16 09:37:00
+Training samples: 19
+Kernel: 0.842**2 * RBF(length_scale=[0.573, 1.33, 2, 0.16, 2, 0.305]) + WhiteKernel(noise_level=0.25)
+R² (training): 0.892398
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.862757
+  Median std: 0.845663
+  Min    std: 0.694772
+  Max    std: 1.017556
+
+============================================================
+Training Run @ 2026-01-16 09:37:12
+Training samples: 25
+Kernel: 0.949**2 * RBF(length_scale=[0.439, 1.2, 2, 0.177, 2, 0.317]) + WhiteKernel(noise_level=0.22)
+R² (training): 0.888366
+Coverage: 20/64 cells = 31%
+Grid Predictive Std Summary:
+  Mean   std: 0.767145
+  Median std: 0.734415
+  Min    std: 0.590436
+  Max    std: 0.970746
+
+============================================================
+Training Run @ 2026-01-19 16:44:15
+Training samples: 12
+Kernel: 1.03**2 * RBF(length_scale=[0.386, 2, 0.963, 2, 2, 0.112]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.455222
+  Median std: 0.474130
+  Min    std: 0.132471
+  Max    std: 0.659691
+
+============================================================
+Training Run @ 2026-01-19 16:44:29
+Training samples: 19
+Kernel: 0.997**2 * RBF(length_scale=[0.697, 0.228, 0.398, 2, 0.821, 2]) + WhiteKernel(noise_level=0.213)
+R² (training): 0.919284
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.549126
+  Median std: 0.548631
+  Min    std: 0.436849
+  Max    std: 0.696771
+
+============================================================
+Training Run @ 2026-01-19 16:45:01
+Training samples: 25
+Kernel: 0.824**2 * RBF(length_scale=[2, 0.21, 0.0728, 0.959, 2, 0.133]) + WhiteKernel(noise_level=0.306)
+R² (training): 0.853158
+Coverage: 20/64 cells = 31%
+Grid Predictive Std Summary:
+  Mean   std: 0.605045
+  Median std: 0.576753
+  Min    std: 0.501554
+  Max    std: 0.748143
+
+============================================================
+Training Run @ 2026-01-19 16:45:36
+Training samples: 12
+Kernel: 0.994**2 * RBF(length_scale=[2, 2, 2, 2, 2, 0.0325]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 11/64 cells = 17%
+Grid Predictive Std Summary:
+  Mean   std: 0.574134
+  Median std: 0.625993
+  Min    std: 0.166789
+  Max    std: 0.822939
+
+============================================================
+Training Run @ 2026-01-19 16:45:48
+Training samples: 19
+Kernel: 0.988**2 * RBF(length_scale=[0.0627, 0.0104, 2, 0.344, 0.22, 1.48]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 17/64 cells = 27%
+Grid Predictive Std Summary:
+  Mean   std: 0.685451
+  Median std: 0.938764
+  Min    std: 0.001399
+  Max    std: 0.977519
+
+============================================================
+Training Run @ 2026-01-19 16:46:01
+Training samples: 25
+Kernel: 0.785**2 * RBF(length_scale=[0.217, 0.0908, 2, 2, 0.3, 2]) + WhiteKernel(noise_level=0.344)
+R² (training): 0.808755
+Coverage: 18/64 cells = 28%
+Grid Predictive Std Summary:
+  Mean   std: 0.743535
+  Median std: 0.699329
+  Min    std: 0.631758
+  Max    std: 0.922031
+
+============================================================
+Training Run @ 2026-03-05 23:08:02
+Training samples: 12
+Kernel: 1.05**2 * RBF(length_scale=[0.516, 0.397, 0.322, 2, 2, 0.376]) + WhiteKernel(noise_level=1e-06)
+R² (training): 1.000000
+Coverage: 12/64 cells = 19%
+Grid Predictive Std Summary:
+  Mean   std: 0.665400
+  Median std: 0.666538
+  Min    std: 0.304637
+  Max    std: 0.938890

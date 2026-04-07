@@ -1,0 +1,32 @@
+[
+  {
+    "match_id": 1,
+    "a_index": 12,
+    "b_index": 17,
+    "round": 2
+  },
+  {
+    "match_id": 2,
+    "a_index": 13,
+    "b_index": 18,
+    "round": 2
+  },
+  {
+    "match_id": 3,
+    "a_index": 14,
+    "b_index": 9,
+    "round": 2
+  },
+  {
+    "match_id": 4,
+    "a_index": 15,
+    "b_index": 0,
+    "round": 2
+  },
+  {
+    "match_id": 5,
+    "a_index": 16,
+    "b_index": 5,
+    "round": 2
+  }
+]

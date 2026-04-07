@@ -1,0 +1,67 @@
+[
+  {
+    "timestamp": "2026-01-21T09:58:16.860570",
+    "object_type": "Vase",
+    "Rating": 5,
+    "parameters": {
+      "Segment Count": 9.0,
+      "Object Width": 2.5,
+      "Twist Angle": 20.0,
+      "Twist Groove Depth": 1.0,
+      "Vertical Wave Frequency": 3.0,
+      "Vertical Wave Depth": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-03-05T22:55:39.960444",
+    "object_type": "Vase",
+    "Rating": 5,
+    "parameters": {
+      "Segment Count": 9.0,
+      "Object Width": 2.5,
+      "Twist Angle": 0.0,
+      "Twist Groove Depth": 4.237410068511963,
+      "Vertical Wave Frequency": 14.732061386108398,
+      "Vertical Wave Depth": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-03-05T22:55:53.590319",
+    "object_type": "Vase",
+    "Rating": 5,
+    "parameters": {
+      "Segment Count": 5.458584785461426,
+      "Object Width": 2.5,
+      "Twist Angle": 12.140288352966309,
+      "Twist Groove Depth": 5.666035175323486,
+      "Vertical Wave Frequency": 14.732061386108398,
+      "Vertical Wave Depth": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-03-05T22:56:05.966803",
+    "object_type": "Vase",
+    "Rating": 5,
+    "parameters": {
+      "Segment Count": 2.0,
+      "Object Width": 2.296478509902954,
+      "Twist Angle": 0.0,
+      "Twist Groove Depth": 5.666035175323486,
+      "Vertical Wave Frequency": 14.732061386108398,
+      "Vertical Wave Depth": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-03-05T22:56:19.242465",
+    "object_type": "Vase",
+    "Rating": 5,
+    "parameters": {
+      "Segment Count": 2.0,
+      "Object Width": 2.296478509902954,
+      "Twist Angle": 0.0,
+      "Twist Groove Depth": 2.6842098236083984,
+      "Vertical Wave Frequency": 11.129023551940918,
+      "Vertical Wave Depth": 2.6151552200317383
+    }
+  }
+]

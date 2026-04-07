@@ -1,0 +1,46 @@
+[
+  {
+    "object_type": "Vase",
+    "parameters": {
+      "Segment Count": 2.0,
+      "Object Width": 2.333333333333333,
+      "Twist Angle": 0.7142857142857142,
+      "Twist Groove Depth": 5.0,
+      "Vertical Wave Frequency": 0.9523809523809523,
+      "Vertical Wave Depth": 2.8571428571428568
+    }
+  },
+  {
+    "object_type": "Vase",
+    "parameters": {
+      "Segment Count": 9.0,
+      "Object Width": 2.492063492063492,
+      "Twist Angle": 20.0,
+      "Twist Groove Depth": 0.9523809523809523,
+      "Vertical Wave Frequency": 11.11111111111111,
+      "Vertical Wave Depth": 2.5396825396825395
+    }
+  },
+  {
+    "object_type": "Vase",
+    "parameters": {
+      "Segment Count": 9.0,
+      "Object Width": 2.492063492063492,
+      "Twist Angle": 11.428571428571427,
+      "Twist Groove Depth": 2.7777777777777777,
+      "Vertical Wave Frequency": 17.460317460317462,
+      "Vertical Wave Depth": 0.47619047619047616
+    }
+  },
+  {
+    "object_type": "Vase",
+    "parameters": {
+      "Segment Count": 6.444444444444445,
+      "Object Width": 2.2936507936507935,
+      "Twist Angle": 0.0,
+      "Twist Groove Depth": 2.7777777777777777,
+      "Vertical Wave Frequency": 0.9523809523809523,
+      "Vertical Wave Depth": 2.8571428571428568
+    }
+  }
+]
